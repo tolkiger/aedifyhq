@@ -1,0 +1,29 @@
+{
+  "app": "python3 app.py",
+  "watch": {
+    "include": [
+      "**"
+    ],
+    "exclude": [
+      "README.md",
+      "cdk*.json",
+      "requirements.txt",
+      "*.py[cod]",
+      "*$py.class",
+      ".env",
+      "venv",
+      ".venv"
+    ]
+  },
+  "context": {
+    "@aws-cdk/core:enableStackNameDuplicates": true,
+    "availability-zones:account=645819131876:region=us-east-1": [
+      "us-east-1a",
+      "us-east-1b",
+      "us-east-1c",
+      "us-east-1d",
+      "us-east-1e",
+      "us-east-1f"
+    ]
+  }
+}
